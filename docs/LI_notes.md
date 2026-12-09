@@ -3,7 +3,7 @@
 Raw material for an article about `ollamaFarm`. Ten points, ordered so they can be read
 straight down as a narrative: the joke, the problem, the build, the honesty.
 
-Every figure below is measured and already carried in [README.md](README.md) — nothing
+Every figure below is measured and already carried in [README.md](../README.md) — nothing
 here is rounded up for effect. If a number is quoted in the article, quote its caveat
 too (see "Do not overclaim").
 
@@ -127,7 +127,7 @@ too (see "Do not overclaim").
   settle than the code around them. Good material for a piece about small design calls.
 - **"There is no API for that."** The VRAM investigation reads as a detective story:
   every endpoint tried, all 404, and the answer turns out to be *measure it yourself*.
-  Written up in full in [docs/vram-discovery.md](docs/vram-discovery.md).
+  Written up in full in [VRAM discovery](vram-discovery.md).
 - **"Silent failure is the expensive kind."** Four defaults, no errors, and a measured
   bill for each. Nothing in this list throws.
 - **"Read-only, except once, and it says so."** The tool is credential-free monitoring

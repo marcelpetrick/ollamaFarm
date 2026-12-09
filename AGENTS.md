@@ -22,7 +22,7 @@ Orientation, in the order worth reading:
 | `README.md` | user-facing, and the doc/code agreement stage tests it |
 | `docs/architecture.md` | C4 context / container / component / dynamic views |
 | `docs/vram-discovery.md` | the VRAM investigation, including the wrong turns |
-| `LI_notes.md` | source material for an article — keep its claims true |
+| `docs/LI_notes.md` | source material for an article — keep its claims true |
 
 ## Hard rules
 

@@ -17,12 +17,12 @@ of `htop` and `btop`, for LLM boxes instead of CPUs.
 One file, no runtime, no daemon, no agent on the servers: bash, `curl`, `jq`, `awk` and a
 terminal.
 
-[![ollamaFarm screen recording preview](media/showcase_preview.gif)](media/showcase.webm)
+[![ollamaFarm screen recording preview](docs/media/showcase_preview.gif)](docs/media/showcase.webm)
 
 <sub>Click the preview for the full-quality recording
-([`media/showcase.webm`](media/showcase.webm), VP9, 38 s).</sub>
+([`showcase.webm`](docs/media/showcase.webm), VP9, 38 s).</sub>
 
-![ollamaFarm watching two Ollama hosts](media/currentState.png)
+![ollamaFarm watching two Ollama hosts](docs/media/currentState.png)
 
 <sub>Two hosts after discovery; `.37` is flagged for `presence_penalty`. Captured from
 v0.0.36.</sub>
@@ -528,7 +528,7 @@ bitten by: [AGENTS.md](AGENTS.md).
 
 Semantic versioning, patch bumped on every commit. `VERSION` near the top of
 `ollamaFarm.sh` is the single source of truth; it is rendered in the header
-(`┌─ Ollama farm 0.0.57 ──…──┐`) so a screenshot or a pasted frame identifies its build,
+(`┌─ Ollama farm 0.0.58 ──…──┐`) so a screenshot or a pasted frame identifies its build,
 and `--version` prints it.
 
 Release tags are created only by the manual Release workflow, after its quality gate.
